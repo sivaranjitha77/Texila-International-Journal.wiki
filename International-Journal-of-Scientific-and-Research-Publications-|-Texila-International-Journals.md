@@ -1,4 +1,5 @@
 ![texilajournal](http://www.texilajournal.com/images/site/logo.png)
+
 TIJ – An Official publication of the Texila American University, open access to all the research scholars.
 TIJ furthers the University's objective of excellence in research and education by publishing worldwide.
 
